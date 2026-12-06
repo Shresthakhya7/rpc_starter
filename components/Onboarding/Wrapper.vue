@@ -12,8 +12,8 @@ const status = ref('')
 async function finishOnboarding(): Promise<void> {
   status.value = 'Creating draft…'
   const draft = await createWeddingDraft({ title: form.title })
-  await updateDesignByField(draft.slug, 'wedding_date', form.date)
-  await updateDesignByField(draft.slug, 'event_details', { venue: form.venue })
+  await updateDesignByField(draft.site_id, 'wedding_date', form.date)
+  await updateDesignByField(draft.site_id, 'event_details', { venue: form.venue })
   status.value = `Draft ${draft.slug} saved (site ${draft.site_id}).`
 }
 

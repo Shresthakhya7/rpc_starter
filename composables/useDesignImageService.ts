@@ -1,4 +1,4 @@
-import type { ImageField, ImageItem, UserDesignRow } from '../types/design'
+import type { ImageField, ImageItem } from '../types/design'
 import { useSupabase } from './useSupabase'
 import { patchSiteContent } from './useDesignFieldsService'
 

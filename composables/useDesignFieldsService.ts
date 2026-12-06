@@ -4,9 +4,6 @@ import { useSupabase } from './useSupabase'
 /**
  * Owner-editor field service.
  *
- * `fetchDesignFields` already reads `wedding_sites`.
- * The write helpers below still talk to the legacy `user_designs` table
- * (and/or `patch_design_content`), keyed by slug.
  */
 export async function fetchDesignFields(weddingLink: string): Promise<WeddingSiteRow> {
   const { data, error } = await useSupabase()
